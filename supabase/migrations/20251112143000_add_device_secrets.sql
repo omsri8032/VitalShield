@@ -16,3 +16,6 @@ select 'dev_001', 'super_secret_123'
 where not exists (select 1 from public.device_secrets where device_id = 'dev_001');
 
 
+
+
+
